@@ -8,3 +8,16 @@ ReactDOM.createRoot(document.getElementById("root")!).render(
     <App />
   </React.StrictMode>,
 );
+
+// GitHub Pages上で、アプリ本体をオフライン起動できるようにする
+if (import.meta.env.PROD && "serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register(`${import.meta.env.BASE_URL}sw.js`, {
+        scope: import.meta.env.BASE_URL,
+      })
+      .catch((error: unknown) => {
+        console.error("Service Workerの登録に失敗しました", error);
+      });
+  });
+}

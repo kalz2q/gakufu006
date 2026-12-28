@@ -1,0 +1,9 @@
+{
+  "name": "楽譜(音付き)",
+  "short_name": "楽譜",
+  "start_url": "/gakufu006/",
+  "scope": "/gakufu006/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#f9fafb"
+}
